@@ -125,6 +125,7 @@ public class Product {
         this.imageData = imageDate;
     }
 
+    //public override
     @Override
     public String toString() {
         return "Product{" +
